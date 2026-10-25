@@ -1,0 +1,28 @@
+type = "bulletin"
+id = "2026-W43"
+publication_date = "2026-10-25"
+summary = "This week has been about the DuckDB 2.0, a terminal-based markdown editor, an introduction to analysing uninitialised variables and a port of TypeScript to Rust."
+
+[[entries]]
+url = "https://motherduck.com/blog/why-duckdb-20-is-faster/"
+title = "Why DuckDB 2.0 is faster"
+summary = "An article introducing DuckDB's new async I/O, faster recursive CTEs and the VARIANT type as an optimal alternative to JSON blobs."
+content_type = "text"
+
+[[entries]]
+url = "https://github.com/mijowi/edamame"
+title = "edamame"
+summary = "A terminal-based markdown editor with automatic rendering for both markdown, images, latex and mermaid diagrams."
+content_type = "text"
+
+[[entries]]
+url = "https://tenderlovemaking.com/2026/10/18/static-analysis-for-the-uninitialized/"
+title = "Static Analysis for the Uninitialized"
+summary = "An article walking through building a static analyzer that detects uninitialized variables in Ruby, modeling each program line as a data-flow rule over a bipartite graph and walking a control-flow graph in reverse post-order to propagate facts."
+content_type = "text"
+
+[[entries]]
+url = "https://blog.cloudflare.com/typescript-rust-port"
+title = "Introducing tsrs: A port of TypeScript to Rust"
+summary = "An article introducing an alternative TypeScript compiler implementation focused on reducing compile time and memory footprint."
+content_type = "text"
