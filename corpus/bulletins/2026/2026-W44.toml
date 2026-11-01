@@ -1,0 +1,28 @@
+type = "bulletin"
+id = "2026-W44"
+publication_date = "2026-11-01"
+summary = "This week has been about a tool for managing Git worktrees, distributed SQLite history, a geolocated Wikipedia browser and a book on Graph theory."
+
+[[entries]]
+url = "https://github.com/max-sixty/worktrunk"
+title = "worktrunk"
+summary = "A tool to manage Git worktrees aiming to make better user experience choices than Git."
+content_type = "text"
+
+[[entries]]
+url = "https://philipotoole.com/twelve-years-of-distributed-sqlite/"
+title = "Twelve years of distributed SQLite"
+summary = "An article reviewing the approaches used so far to build a distributed system on top of Sqlite."
+content_type = "text"
+
+[[entries]]
+url = "https://edjefferson.com/localwiki/"
+title = "Local wikipedia"
+summary = "A service offering Wikipedia articles filtered by a given geolocation."
+content_type = "text"
+
+[[entries]]
+url = "https://vertex.degree/"
+title = "Start Doing Graph Theory"
+summary = "An introductory textbook about using graph theory to solve puzzles, prove theorems, and everything in between."
+content_type = "text"
