@@ -1,0 +1,28 @@
+type = "bulletin"
+id = "2026-W45"
+publication_date = "2026-11-08"
+summary = "This week has been about Kafka inside Postgres, declarative dragging, a failed use of DuckDB and Typst for the Web."
+
+[[entries]]
+url = "https://rynr.dev/blog/kafgres/"
+title = "Kafgres: Embedding a Kafka Broker into Postgres"
+summary = "An article introducing a Postgres extension to make it able to produce Kafka messages."
+content_type = "text"
+
+[[entries]]
+url = "https://declarative-dragging.github.io/"
+title = "Declarative dragging"
+summary = "An article introducing a novel approach to interactive visualisations with a reference implementation named [Dragology](https://github.com/declarative-dragging/dragology)."
+content_type = "text"
+
+[[entries]]
+url = "https://posthog.com/blog/moving-off-duckdb"
+title = "Moving off DuckDB"
+summary = "An article on the challenges the authors found with DuckDB and Ducklake that made they move away from it for cloud-based big data analytics."
+content_type = "text"
+
+[[entries]]
+url = "https://github.com/Myriad-Dreamin/typst.ts"
+title = "typst.ts"
+summary = "A project to render Typst in the web browser."
+content_type = "text"
