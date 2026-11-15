@@ -1,0 +1,28 @@
+type = "bulletin"
+id = "2026-W46"
+publication_date = "2026-11-15"
+summary = "This week has been about whitespaces in Unicode, null-terminated strings, writing good technical documents and an S3 compatible distributed object storage."
+
+[[entries]]
+url = "https://serce.me/posts/2026-10-30-how-hard-is-it-to-check-for-whitespace"
+title = "How hard is it to check for whitespace?"
+summary = "An article looking into the variety of white space characters offered by Unicode."
+content_type = "text"
+
+[[entries]]
+url = "https://longtran2904.substack.com/p/c-strings-a-50-year-mistake"
+title = "C Strings: A 50-Year Mistake"
+summary = "An article argumenting pro length-based strings as a better design choice over null-terminated char streams."
+content_type = "text"
+
+[[entries]]
+url = "https://refactoringenglish.com/excerpts/write-an-effective-design-doc/"
+title = "How to Write an Effective Software Design Document"
+summary = "An article on the value of technical design documents and the principles that underpin them."
+content_type = "text"
+
+[[entries]]
+url = "https://github.com/rustfs/rustfs"
+title = "RustFS"
+summary = "A high-performance, distributed object storage system offering a broad S3 API compatibility, and is optimised for data lakes and big data workloads."
+content_type = "text"
