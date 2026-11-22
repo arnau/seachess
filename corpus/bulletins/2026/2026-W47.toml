@@ -1,0 +1,28 @@
+type = "bulletin"
+id = "2026-W47"
+publication_date = "2026-11-22"
+summary = "This week has been about a Helix fork, DuckDB with OPFS, a terminal workbench and the tradeoffs of GPUI."
+
+[[entries]]
+url = "https://github.com/mitos-editor/mitos"
+title = "mitos"
+summary = "A modal text editor forked from [Helix](https://github.com/helix-editor/helix), providing the same selection-first editing model with multi-select, built-in language server support, and tree-sitter-powered syntax awareness."
+content_type = "text"
+
+[[entries]]
+url = "https://duckdb.org/2026/09/18/opfs-wasm"
+title = "Persistent Databases in the Browser with DuckDB-Wasm and OPFS"
+summary = "An article walking through how to use DuckDB in WebAssembly persisting data using the browser's Origin Private File System (OPFS)."
+content_type = "text"
+
+[[entries]]
+url = "https://github.com/l0ng-ai/tty7"
+title = "tty7"
+summary = "A terminal workbench with persistent sessions orchestrated by a background service a-la tmux."
+content_type = "text"
+
+[[entries]]
+url = "https://blog.zortax.de/posts/a-critique-of-gpui"
+title = "A Critique of GPUI"
+summary = "An article exploring the tradeoffs and ergonomics of immediate-like UI frameworks versus signal-based ones."
+content_type = "text"
