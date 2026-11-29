@@ -1,0 +1,28 @@
+type = "bulletin"
+id = "2026-W48"
+publication_date = "2026-11-29"
+summary = "This week has been about uuidv7 in Postgres, incident.io's AI spend, a tool to render mermaid diagrams and Rust's orphan rule."
+
+[[entries]]
+url = "https://postgres.ai/blog/20261105-uuidv4-vs-uuidv7"
+title = "UUIDv4 vs UUIDv7: what a random primary key costs in Postgres"
+summary = "An article analysing the differences of using UUIDv4 or UUIDv7 as primary keys in Postgres."
+content_type = "text"
+
+[[entries]]
+url = "https://blog.pragmaticengineer.com/the-pulse-details-of-incident-ios-ai-spend/"
+title = "The Pulse: Details of incident.io’s AI spend"
+summary = "An article analysing the impact of agentic coding for the company Incident.io. It gives a peek on which metrics they use to analyse whether the cost is worth it."
+content_type = "text"
+
+[[entries]]
+url = "https://pele.run/"
+title = "Pele"
+summary = "A tool to render mermaid diagrams as SVG, stylable with CSS."
+content_type = "text"
+
+[[entries]]
+url = "https://edvong.com/bypass-orphan-rule/"
+title = "How to Bypass Rust's Orphan Rule"
+summary = "An article looking at options for dealing with Rust's orphan rule."
+content_type = "text"
