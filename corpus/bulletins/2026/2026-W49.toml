@@ -1,0 +1,28 @@
+type = "bulletin"
+id = "2026-W49"
+publication_date = "2026-12-06"
+summary = "This week has been about Dirac's theorem, a Pandoc-like tool, Ford and AI and how AI is powered."
+
+[[entries]]
+url = "https://prideout.net/blog/dirac-dinner-party/"
+title = "Dirac’s Theorem at a Dinner Party"
+summary = "An article giving an intuitive, dinner-party-flavored proof of Dirac's 1952 theorem that a graph where every vertex is connected to at least half the other vertices is guaranteed to have a Hamiltonian cycle."
+content_type = "text"
+
+[[entries]]
+url = "https://weavon.org/"
+title = "Weavon"
+summary = "A tool for converting beteween document formats (markdown, HTML, Word, etc). Designed as a drop-in Pandoc replacement."
+content_type = "text"
+
+[[entries]]
+url = "https://howardyu.substack.com/p/ford-got-automation-right-in-the"
+title = "Ford Got Automation Right in the 1980s. But It Forgot Its Own Lesson With AI"
+summary = "An article about Ford illustrating a lesson about automation: AI, or any technology, should never be used to make a wasteful process run faster."
+content_type = "text"
+
+[[entries]]
+url = "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/"
+title = "How AI is powered: a breakdown of BYOP and grid power"
+summary = "An article examining how data centres used for AI are powered. It uses Anthropic as a case study."
+content_type = "text"
